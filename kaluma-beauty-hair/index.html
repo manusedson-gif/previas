@@ -7,9 +7,9 @@
 <meta name="description" content="Salão de beleza no Sítio Cercado, Curitiba. Nota 4,4 no Google com 240 avaliações. Fale pelo WhatsApp.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
 <style>
-:root{--tinta:#2e1a2b;--texto:#6a5566;--espuma:#fbf6f8;--agua:#f3e1e9;--mar:#a2396f;--mar-e:#7d2853;--sol:#f2b84b;--branco:#fff;--linha:#ead3dd;--ft:"Fraunces";--fc:"DM Sans"}
+:root{--tinta:#2e1a2b;--texto:#6a5566;--espuma:#fbf6f8;--agua:#f3e1e9;--mar:#a2396f;--mar-e:#7d2853;--sol:#f2b84b;--branco:#fff;--linha:#ead3dd;--ft:"Nunito";--fc:"DM Sans"}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;overflow-x:clip}body{overflow-x:clip;max-width:100%}
 body{font-family:var(--fc),"Segoe UI",system-ui,sans-serif;color:var(--tinta);background:var(--espuma);line-height:1.6;font-size:17px;padding-bottom:0}
@@ -44,7 +44,7 @@ h3{font-size:24px;font-weight:700}
 .palco{position:relative;max-width:440px;margin-left:auto;width:100%}
 .palco .f1{aspect-ratio:4/5;border-radius:48% 52% 46% 54%/40% 42% 58% 60%;overflow:hidden;background:var(--agua)}
 .palco .f2{position:absolute;left:-13%;bottom:-7%;width:44%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:7px solid var(--espuma);background:var(--agua)}
-.bolha{position:absolute;border-radius:50%;background:radial-gradient(circle at 32% 28%,#fff 0 12%,rgba(255,255,255,.35) 13% 30%,rgba(15,127,134,.16) 70%);box-shadow:inset 0 0 0 1.5px rgba(15,127,134,.25)}
+.bolha{position:absolute;border-radius:50%;background:radial-gradient(circle at 32% 28%,#fff 0 12%,rgba(255,255,255,.35) 13% 30%,color-mix(in srgb,var(--mar) 18%,transparent) 70%);box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--mar) 28%,transparent)}
 .b1{width:86px;height:86px;right:-26px;top:9%}.b2{width:42px;height:42px;right:13%;top:-20px}.b3{width:28px;height:28px;left:6%;top:16%}
 @media(prefers-reduced-motion:no-preference){.bolha{animation:boia 6s ease-in-out infinite}.b2{animation-delay:-2s}.b3{animation-delay:-4s}@keyframes boia{50%{transform:translateY(-12px)}}}
 
@@ -181,7 +181,7 @@ h3{font-size:24px;font-weight:700}
  @keyframes acena{0%,88%,100%{transform:rotate(0)}91%{transform:rotate(-14deg)}94%{transform:rotate(12deg)}97%{transform:rotate(-6deg)}}
 }
 @media(max-width:860px){.js .linha-t::before{clip-path:inset(0 0 100% 0)}}
-.palco .f1{border-radius:999px 999px 28px 28px}.js .palco .f1{animation:surge .9s cubic-bezier(.2,.8,.2,1) .15s both}
+
 </style>
 </head>
 <body>
@@ -207,7 +207,7 @@ h3{font-size:24px;font-weight:700}
   <div class="palco">
    <div class="f1"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qoqb4sKwCdhbEyn0h_ncNNLzZYI_V7zngikTHrUHOEJnXJ2cTcnOY7SK7FGNq8NYqTgEniGhlVa92nxVSDWMiPO9TZJH-S1jbfyuILTUkVYK_u-oVYNFacUblLdA7kvd_Q3qA=w900-h900-k-no" alt="Trabalho realizado no Kaluma Beauty &amp; Hair" loading="lazy"></div>
    <div class="f2"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QbmMhkd0DeGFpZA-zpovHutsIkDPFSDl9cMMLsAhIrfqahTV6S5l67deqGlGH8wxAbPK8h_npuSkn7RTTXXnG4sO7YJ1L2C6yqRzyGJOUfWzlixcJUuoU3SYmejn6hAuXpCer5=w500-h500-k-no" alt="Trabalho realizado no Kaluma Beauty &amp; Hair" loading="lazy"></div>
-   
+   <span class="bolha b1"></span><span class="bolha b2"></span><span class="bolha b3"></span>
   </div>
  </section>
 </div>
@@ -251,7 +251,7 @@ h3{font-size:24px;font-weight:700}
  </div>
 </div></section>
 
-<section class="fim"><div class="w" style="position:relative">
+<section class="fim"><span class="bolha fb1"></span><span class="bolha fb2"></span><span class="bolha fb3"></span><span class="bolha fb4"></span><div class="w" style="position:relative">
  <h2 class="rv">Vamos agendar seu horário?</h2>
  <p>Chame no WhatsApp e encontramos o melhor dia para você.</p>
  <a class="bt sol" href="https://wa.me/5541998554916?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5.1-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.15l-.3-.18-3 .78.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.25-.12-1.45-.72-1.68-.8-.22-.08-.39-.12-.55.13-.16.24-.63.79-.77.95-.14.16-.28.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.28.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.22.25-.85.83-.85 2.03s.87 2.36.99 2.52c.12.16 1.72 2.62 4.16 3.67.58.25 1.03.4 1.39.51.58.19 1.11.16 1.53.1.47-.07 1.45-.59 1.65-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.47-.29z"/></svg>Agendar pelo WhatsApp</a>

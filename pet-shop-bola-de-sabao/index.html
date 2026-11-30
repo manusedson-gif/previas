@@ -153,6 +153,19 @@ h3{font-size:24px;font-weight:700}
 }
 @media(max-width:520px){.sv{grid-template-columns:1fr}.sv .img{min-height:0;aspect-ratio:16/11}.acoes .bt{width:100%}}
 
+.deco{position:absolute;display:grid;place-items:center;color:var(--mar)}
+.deco svg{width:56%;height:56%;display:block}
+.palco .deco{background:var(--branco);border-radius:50%;box-shadow:0 10px 26px rgba(20,30,40,.13)}
+.palco .d1{width:74px;height:74px;right:-24px;top:9%;color:var(--mar)}
+.palco .d2{width:52px;height:52px;right:15%;top:-22px;background:var(--sol);color:var(--tinta)}
+.palco .d3{width:44px;height:44px;left:2%;top:13%}
+.fim .deco{color:var(--sol);opacity:.4}
+.fim .deco svg{width:100%;height:100%}
+.fim .fd1{width:74px;height:74px;left:7%;bottom:-30px}.fim .fd2{width:40px;height:40px;left:23%;bottom:30%}.fim .fd3{width:56px;height:56px;right:10%;bottom:12%}
+@media(prefers-reduced-motion:no-preference){.palco .deco{animation:boia 6s ease-in-out infinite}.palco .d2{animation-delay:-2s}.palco .d3{animation-delay:-4s}
+ .fim .deco{animation:sobedeco 12s linear infinite}.fim .fd2{animation-duration:9s;animation-delay:-3s}.fim .fd3{animation-duration:14s;animation-delay:-6s}
+ @keyframes sobedeco{0%{transform:translateY(40px) rotate(0);opacity:0}15%{opacity:.4}85%{opacity:.4}100%{transform:translateY(-320px) rotate(40deg);opacity:0}}}
+@media(max-width:860px){.palco .d1{width:58px;height:58px;right:-8px}.palco .d2{width:44px;height:44px}.palco .d3{width:38px;height:38px}}
 /* movimento */
 .sv .img img,.galeria img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .sv:hover .img img,.galeria div:hover img{transform:scale(1.06)}

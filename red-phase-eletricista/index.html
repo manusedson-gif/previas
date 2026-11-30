@@ -153,6 +153,19 @@ h3{font-size:24px;font-weight:700}
 }
 @media(max-width:520px){.sv{grid-template-columns:1fr}.sv .img{min-height:0;aspect-ratio:16/11}.acoes .bt{width:100%}}
 
+.deco{position:absolute;display:grid;place-items:center;color:var(--mar)}
+.deco svg{width:56%;height:56%;display:block}
+.palco .deco{background:var(--branco);border-radius:50%;box-shadow:0 10px 26px rgba(20,30,40,.13)}
+.palco .d1{width:74px;height:74px;right:-24px;top:9%;color:var(--mar)}
+.palco .d2{width:52px;height:52px;right:15%;top:-22px;background:var(--sol);color:var(--tinta)}
+.palco .d3{width:44px;height:44px;left:2%;top:13%}
+.fim .deco{color:var(--sol);opacity:.4}
+.fim .deco svg{width:100%;height:100%}
+.fim .fd1{width:74px;height:74px;left:7%;bottom:-30px}.fim .fd2{width:40px;height:40px;left:23%;bottom:30%}.fim .fd3{width:56px;height:56px;right:10%;bottom:12%}
+@media(prefers-reduced-motion:no-preference){.palco .deco{animation:boia 6s ease-in-out infinite}.palco .d2{animation-delay:-2s}.palco .d3{animation-delay:-4s}
+ .fim .deco{animation:sobedeco 12s linear infinite}.fim .fd2{animation-duration:9s;animation-delay:-3s}.fim .fd3{animation-duration:14s;animation-delay:-6s}
+ @keyframes sobedeco{0%{transform:translateY(40px) rotate(0);opacity:0}15%{opacity:.4}85%{opacity:.4}100%{transform:translateY(-320px) rotate(40deg);opacity:0}}}
+@media(max-width:860px){.palco .d1{width:58px;height:58px;right:-8px}.palco .d2{width:44px;height:44px}.palco .d3{width:38px;height:38px}}
 /* movimento */
 .sv .img img,.galeria img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .sv:hover .img img,.galeria div:hover img{transform:scale(1.06)}
@@ -181,7 +194,7 @@ h3{font-size:24px;font-weight:700}
  @keyframes acena{0%,88%,100%{transform:rotate(0)}91%{transform:rotate(-14deg)}94%{transform:rotate(12deg)}97%{transform:rotate(-6deg)}}
 }
 @media(max-width:860px){.js .linha-t::before{clip-path:inset(0 0 100% 0)}}
-
+.palco .f1{border-radius:28px}.palco .f2{border-radius:20px;border-width:6px}.galeria div{border-radius:14px}.sv,.cx{border-radius:20px}.nota{border-radius:24px}.js .palco .f1{animation:surge .9s cubic-bezier(.2,.8,.2,1) .15s both}
 </style>
 </head>
 <body>
@@ -207,7 +220,7 @@ h3{font-size:24px;font-weight:700}
   <div class="palco">
    <div class="f1"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SHr3x22TL57g3y7kg_jvN1MjeVgjqDb8b7Wf1DZKTkJVHCD6y-vgqDrL0h5piOlBFqKHwZa7beY5T4H-7qbvkPZyApdUbXdXPWv1ONCaHKo8G9Us-2xy0ovfVLRY_wM3WewbRfxbCsGfES=w900-h900-k-no" alt="Serviço realizado por Red Phase Eletricista" loading="lazy"></div>
    <div class="f2"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rbr8NuNyD_fsipEbraUIfRw5L8jJdqrBHAZal9ucUjwKWNxILrQ70nwr126DAnjYKX9PVOMvLNO2AgbwDUJaTfIdJKWah3UhDvV9chGAgfTO-08Q9AGHJ2YbKS-D43LkJboaueK7UR_Qg=w500-h500-k-no" alt="Serviço realizado por Red Phase Eletricista" loading="lazy"></div>
-   <span class="bolha b1"></span><span class="bolha b2"></span><span class="bolha b3"></span>
+   <span class="deco d1" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L5 14h6l-1 8 8-12h-6z"/></svg></span><span class="deco d2" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.5 8-7 10-3.5-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span><span class="deco d3" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9H4z"/><path d="M10 20v-5h4v5"/></svg></span>
   </div>
  </section>
 </div>
@@ -251,7 +264,7 @@ h3{font-size:24px;font-weight:700}
  </div>
 </div></section>
 
-<section class="fim"><span class="bolha fb1"></span><span class="bolha fb2"></span><span class="bolha fb3"></span><span class="bolha fb4"></span><div class="w" style="position:relative">
+<section class="fim"><span class="deco fd1" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L5 14h6l-1 8 8-12h-6z"/></svg></span><span class="deco fd2" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.5 8-7 10-3.5-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span><span class="deco fd3" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9H4z"/><path d="M10 20v-5h4v5"/></svg></span><div class="w" style="position:relative">
  <h2 class="rv">Precisa de um orçamento?</h2>
  <p>Mande uma mensagem com o que você precisa.</p>
  <a class="bt sol" href="https://wa.me/5541999351859?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5.1-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.15l-.3-.18-3 .78.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.25-.12-1.45-.72-1.68-.8-.22-.08-.39-.12-.55.13-.16.24-.63.79-.77.95-.14.16-.28.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.28.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.22.25-.85.83-.85 2.03s.87 2.36.99 2.52c.12.16 1.72 2.62 4.16 3.67.58.25 1.03.4 1.39.51.58.19 1.11.16 1.53.1.47-.07 1.45-.59 1.65-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.47-.29z"/></svg>Pedir orçamento pelo WhatsApp</a>

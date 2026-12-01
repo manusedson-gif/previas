@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beleza em Curitiba | Informações e agendamento</title>
+<meta name="description" content="Entre em contato pelo WhatsApp para consultar serviços, valores e disponibilidade de horários em Curitiba.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#a2396f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Beleza em Curitiba | Informações e agendamento">
+<meta property="og:description" content="Converse pelo WhatsApp, tire suas dúvidas e consulte a disponibilidade para a sua visita.">
+<meta property="og:locale" content="pt_BR">
+<style>
+:root{--tinta:#2e1a2b;--texto:#6a5566;--espuma:#fbf6f8;--agua:#f3e1e9;--mar:#a2396f;--mar-e:#7d2853;--sol:#f2b84b;--branco:#fff;--linha:#ead3dd;--ft:"Nunito","Trebuchet MS",sans-serif;--fc:"DM Sans","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{font-family:var(--fc);color:var(--tinta);background:var(--espuma);line-height:1.6;font-size:16px;overflow-wrap:break-word}
+a{color:inherit}
+svg{display:block}
+h1,h2,h3{font-family:var(--ft);line-height:1.08;letter-spacing:-.025em}
+h1{font-size:clamp(39px,6.6vw,72px);font-weight:800}
+h2{font-size:clamp(30px,4.4vw,46px);font-weight:800;margin-bottom:14px}
+h3{font-size:24px}
+.w{width:min(100% - 40px,1120px);margin-inline:auto}
+.skip{position:fixed;top:10px;left:10px;z-index:100;background:var(--tinta);color:white;padding:12px 18px;transform:translateY(-160%)}
+.skip:focus{transform:none}
+a:focus-visible{outline:3px solid var(--sol);outline-offset:5px}
+.topo{display:flex;align-items:center;min-height:114px;padding:22px 0}
+.marca{max-width:280px;font-family:var(--ft);font-size:24px;font-weight:800;text-decoration:none;line-height:1.15;letter-spacing:-.03em}
+.marca small{display:block;font-family:var(--fc);font-size:11px;text-transform:uppercase;letter-spacing:.24em;color:var(--mar);margin-top:7px}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-size:16px;font-weight:700;text-align:center;text-decoration:none;padding:15px 24px;border-radius:999px;background:var(--mar);color:#fff;transition:transform .2s,background .2s;min-height:54px}
+.bt:hover{background:var(--mar-e);transform:translateY(-3px)}
+.bt.sol{background:var(--sol);color:var(--tinta)}
+.bt.sol:hover{background:#ffd16f}
+.bt.linha{background:transparent;color:var(--tinta);box-shadow:inset 0 0 0 2px var(--tinta)}
+.bt.linha:hover{background:var(--agua)}
+.bt svg{width:21px;height:21px;flex:none}
+.heroi{display:flex;flex-direction:column;padding:12px 0 62px}
+.heroi .copy{display:contents}
+.heroi h1{order:1}
+.heroi .l{order:2;font-size:19px;color:var(--texto);margin:20px 0 30px;max-width:29em}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+.heroi .acoes{order:4;width:100%}
+.heroi .acoes .bt{width:100%}
+.micro{order:5;display:flex;align-items:center;gap:9px;font-size:14px;color:var(--texto);margin-top:22px}
+.micro::before{content:"";width:8px;height:8px;flex:none;border-radius:50%;background:var(--mar)}
+.palco{order:3;position:relative;width:84%;max-width:350px;margin:0 auto 38px}
+.f1{aspect-ratio:4/5;border-radius:48% 52% 46% 54%/40% 42% 58% 60%;background:radial-gradient(ellipse at 30% 20%,#fff3dc 0,transparent 45%),linear-gradient(145deg,#eac1d2,#d291af 55%,#a2396f);position:relative;overflow:hidden;display:grid;place-items:center}
+.f1::after{content:"";position:absolute;width:110%;height:68%;border:1px solid #ffffff70;border-radius:50%;transform:rotate(-37deg)}
+.art{width:76%;height:auto;color:var(--tinta);position:relative;z-index:1}
+.f2{position:absolute;left:-8%;bottom:-2%;width:39%;aspect-ratio:1;border:7px solid var(--espuma);border-radius:50%;background:var(--tinta);color:var(--sol);display:grid;place-items:center}
+.f2 svg{width:46%;height:46%}
+.deco{position:absolute;display:grid;place-items:center;border-radius:50%;background:#fff;box-shadow:0 10px 26px #2e1a2b15;color:var(--mar)}
+.deco svg{width:54%;height:54%}
+.d1{width:60px;height:60px;right:-9px;top:13%}
+.d2{width:46px;height:46px;right:17%;top:-12px;background:var(--sol);color:var(--tinta)}
+.fatos{background:var(--tinta);color:white}
+.fatos .w{display:grid}
+.fato{display:flex;gap:16px;align-items:center;padding:24px 8px}
+.fato+.fato{border-top:1px solid #ffffff24}
+.fato svg{width:32px;height:32px;color:var(--sol);flex:none}
+.fato b{display:block;font-size:17px}
+.fato span{font-size:14px;color:#e0cfdc}
+.sec{padding:62px 0}
+.intro{color:var(--texto);max-width:36em;font-size:18px;margin-bottom:34px}
+.servicos{display:grid;gap:22px}
+.sv{background:white;border-radius:28px;overflow:hidden;display:grid;transition:transform .25s,box-shadow .25s}
+.sv:hover{transform:translateY(-4px);box-shadow:0 18px 40px #2e1a2b12}
+.sv .visual{min-height:160px;background:linear-gradient(140deg,#f8ebf1,var(--agua));display:grid;place-items:center;position:relative;overflow:hidden}
+.sv .visual::before{content:"";position:absolute;width:144px;height:144px;border:1px solid #a2396f25;border-radius:47% 53% 65% 35%;transform:rotate(-20deg)}
+.sv .visual svg{width:64px;height:64px;color:var(--mar);position:relative}
+.sv .tx{padding:27px}
+.sv p{color:var(--texto);font-size:16px;margin:10px 0 15px}
+.sv ul{list-style:none;display:grid;gap:8px;font-size:15px}
+.sv li{position:relative;padding-left:27px}
+.sv li::before{content:"✓";position:absolute;left:0;top:2px;width:19px;height:19px;line-height:19px;font-size:12px;font-weight:bold;text-align:center;border-radius:50%;background:var(--agua);color:var(--mar)}
+.etapas{background:var(--agua)}
+.linha-t{list-style:none;display:grid;gap:27px;counter-reset:e;position:relative}
+.linha-t::before{content:"";position:absolute;left:27px;top:28px;bottom:42px;border-left:3px dotted var(--mar)}
+.linha-t li{counter-increment:e;position:relative;display:grid;grid-template-columns:56px 1fr;column-gap:18px}
+.linha-t li::before{content:counter(e);font-family:var(--ft);font-weight:800;font-size:24px;width:56px;height:56px;border-radius:50%;background:white;color:var(--mar);display:grid;place-items:center;grid-row:span 2;box-shadow:0 0 0 6px var(--agua);position:relative}
+.linha-t b{font-family:var(--ft);font-size:21px;line-height:1.2;display:block;margin-bottom:6px}
+.linha-t span{color:var(--texto)}
+.galeria{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.inspira{aspect-ratio:3/4;border-radius:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;background:var(--agua);padding:15px;text-align:center;overflow:hidden}
+.inspira:nth-child(even){transform:translateY(24px)}
+.inspira:nth-child(2){background:#f7e8c9}
+.inspira:nth-child(3){background:var(--tinta);color:#fff}
+.inspira:nth-child(4){background:#e9d4e6}
+.inspira svg{width:56px;height:56px;transition:transform .4s}
+.inspira:hover svg{transform:rotate(-8deg) scale(1.1)}
+.inspira span{font-family:var(--ft);font-size:19px;font-weight:bold;line-height:1.15}
+.nota{background:var(--mar);color:#fff;border-radius:34px;padding:34px 25px;display:grid;gap:22px;text-align:center;align-items:center}
+.nota .icone{width:75px;height:75px;border-radius:50%;background:#ffffff18;display:grid;place-items:center;margin:auto}
+.nota .icone svg{width:38px;height:38px;color:var(--sol)}
+.nota h2{font-size:clamp(27px,3.2vw,36px)}
+.nota p{color:#faeaf3;max-width:32em;margin:auto}
+.visita{display:grid;gap:22px}
+.cx{background:#fff;border-radius:28px;padding:28px}
+.cx h3{margin-bottom:14px}
+.cx p{color:var(--texto);margin-bottom:20px}
+.cx .contato{font-family:var(--ft);font-size:clamp(22px,4vw,28px);font-weight:bold;color:var(--mar);display:block;text-decoration:none;margin-bottom:14px}
+.detalhes{display:grid;gap:14px}
+.detalhes div{padding-bottom:14px;border-bottom:1px solid var(--linha)}
+.detalhes div:last-child{border:0;padding-bottom:0}
+.detalhes dt{font-weight:bold}
+.detalhes dd{color:var(--texto)}
+.fim{background:var(--tinta);color:#fff;text-align:center;padding:74px 0 88px;position:relative;overflow:hidden}
+.fim .w{position:relative;z-index:1}
+.fim h2{max-width:15em;margin:0 auto 17px}
+.fim p{color:#e0cfdc;margin:0 auto 27px;max-width:34em}
+.bolha{position:absolute;border:1px solid #f2b84b40;border-radius:50%;background:radial-gradient(circle at 30% 25%,#f2b84b20,transparent 65%);width:100px;height:100px;left:4%;bottom:-28px}
+.bolha.b2{width:60px;height:60px;left:auto;right:5%;top:20%}
+.rp{background:#241420;color:#d2c0cd;font-size:15px;padding:58px 0 100px;position:relative}
+.rp::before{content:"";position:absolute;left:0;right:0;top:-1px;height:26px;background:radial-gradient(circle at 13px 0,var(--tinta) 13px,transparent 14px) 0 0/26px 26px repeat-x}
+.rp-g{display:grid;gap:28px;padding-bottom:34px;border-bottom:1px solid #ffffff20}
+.rp h3,.rp h4{color:#fff;margin-bottom:10px}
+.rp h3{font-size:24px}
+.rp h4{font-family:var(--ft);font-size:18px}
+.rp p{max-width:28em}
+.rp a{color:var(--sol);text-decoration:none}
+.rp a:hover{text-decoration:underline}
+.rp nav{display:grid;justify-items:start;gap:5px}
+.rp-f{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:24px;font-size:13px}
+.zap{position:fixed;right:17px;bottom:17px;z-index:20;display:flex;align-items:center;justify-content:center;width:62px;height:62px;border-radius:50%;background:#198b48;color:#fff;text-decoration:none;box-shadow:0 10px 28px #125b4340;transition:transform .2s}
+.zap:hover{transform:translateY(-4px)}
+.zap svg{width:33px;height:33px}
+.zap::after{content:"";position:absolute;inset:0;border-radius:inherit;border:1px solid #198b4860}
+.icons{position:absolute;width:0;height:0;overflow:hidden}
+@media(min-width:560px){
+.sv{grid-template-columns:36% 1fr}.sv .visual{min-height:240px}
+.heroi .acoes .bt{width:auto}
+.rp-g{grid-template-columns:1fr 1fr}.rp-g>div:first-child{grid-column:1/-1}
+}
+@media(min-width:861px){
+body{font-size:17px}.w{width:min(100% - 48px,1120px)}
+.topo{min-height:124px}
+.heroi{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:48px;padding:24px 0 80px}
+.heroi .copy{display:block}.heroi .l{font-size:20px}
+.palco{width:100%;max-width:430px;margin:0 0 0 auto}
+.d1{width:74px;height:74px;right:-10px}.d2{width:52px;height:52px}
+.fatos .w{grid-template-columns:repeat(3,minmax(0,1fr))}
+.fato{padding:27px 12px}.fato+.fato{border-top:0;border-left:1px solid #ffffff24;padding-left:25px}
+.sec{padding:84px 0}.servicos{grid-template-columns:1fr 1fr}
+.sv{grid-template-columns:36% 1fr}.sv .tx{padding:25px}
+.linha-t{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.linha-t::before{left:28px;right:28px;top:27px;bottom:auto;border-left:0;border-top:3px dotted var(--mar)}
+.linha-t li{display:block}.linha-t li::before{margin-bottom:20px}
+.galeria{grid-template-columns:repeat(4,minmax(0,1fr))}
+.inspira{gap:30px}.inspira svg{width:76px;height:76px}.inspira span{font-size:23px}
+.nota{grid-template-columns:auto 1fr auto;text-align:left;padding:42px;gap:28px}.nota p{margin:0}
+.visita{grid-template-columns:1fr 1fr}.cx{padding:34px}
+.rp{padding-bottom:30px}.rp-g{grid-template-columns:1.4fr 1fr 1fr}.rp-g>div:first-child{grid-column:auto}
+.rp-f{padding-right:70px}
+}
+@media(prefers-reduced-motion:no-preference){
+.heroi h1,.heroi .l{animation:entrada .8s both}.heroi .l{animation-delay:.12s}
+.f1{animation:surge 1s both,onda 9s ease-in-out 1s infinite}
+.deco,.bolha{animation:boia 6s ease-in-out infinite}.d2,.b2{animation-delay:-3s}
+.zap::after{animation:pulso 2.8s ease-out infinite}
+.rv{transition:opacity .7s ease,transform .7s ease;transition-delay:var(--d,0s)}
+.rv.wait{opacity:0;transform:translateY(25px)}
+@keyframes entrada{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@keyframes surge{from{opacity:0;transform:scale(.88)}to{opacity:1;transform:scale(1)}}
+@keyframes onda{50%{border-radius:54% 46% 52% 48%/46% 52% 48% 54%}}
+@keyframes boia{50%{translate:0 -12px}}
+@keyframes pulso{80%,100%{transform:scale(1.35);opacity:0}}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<symbol id="spark" viewBox="0 0 48 48"><path d="m24 5 4.8 14.2L43 24l-14.2 4.8L24 43l-4.8-14.2L5 24l14.2-4.8Z"/><path d="M39 4v8M35 8h8"/></symbol>
+<symbol id="chat" viewBox="0 0 48 48"><path d="M40 23c0 10-7 17-17 17a20 20 0 0 1-8-2L5 42l3-11a18 18 0 0 1-2-8C6 13 13 6 23 6s17 7 17 17Z"/><path d="M15 23h16M15 17h11M15 29h9"/></symbol>
+<symbol id="calendar" viewBox="0 0 48 48"><rect x="7" y="10" width="34" height="32" rx="6"/><path d="M15 6v9M33 6v9M7 21h34m-26 9 6 6 12-11"/></symbol>
+<symbol id="pin" viewBox="0 0 48 48"><path d="M38 19c0 11-14 24-14 24S10 30 10 19a14 14 0 0 1 28 0Z"/><circle cx="24" cy="19" r="5"/></symbol>
+<symbol id="heart" viewBox="0 0 48 48"><path d="M24 41S6 30 6 17a10 10 0 0 1 18-6 10 10 0 0 1 18 6c0 13-18 24-18 24Z"/></symbol>
+<symbol id="reference" viewBox="0 0 48 48"><rect x="7" y="6" width="34" height="36" rx="6"/><circle cx="18" cy="17" r="4"/><path d="m8 35 11-11 8 8 5-5 9 9"/></symbol>
+<symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .78.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.25-.12-1.45-.72-1.68-.8-.22-.08-.39-.12-.55.13-.16.24-.63.79-.77.95-.14.16-.28.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.28.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.22.25-.85.83-.85 2.03s.87 2.36.99 2.52c.12.16 1.72 2.62 4.16 3.67.58.25 1.03.4 1.39.51.58.19 1.11.16 1.53.1.47-.07 1.45-.59 1.65-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.47-.29Z"/></symbol>
+</defs>
+</svg>
+
+<header class="topo w">
+<a class="marca" href="./" aria-label="Beleza em Curitiba — início">Beleza em Curitiba<small>Contato e agendamento</small></a>
+</header>
+
+<main id="conteudo">
+<section class="heroi w" aria-labelledby="titulo">
+<div class="copy">
+<h1 id="titulo">Seu próximo cuidado de beleza começa por aqui.</h1>
+<p class="l">Quer planejar uma visita em Curitiba? Conte pelo WhatsApp o que você procura e consulte serviços, valores e horários disponíveis.</p>
+<div class="acoes">
+<a class="bt" href="https://wa.me/554187653887?text=Ol%C3%A1%21%20Quero%20informa%C3%A7%C3%B5es%20sobre%20servi%C3%A7os%20e%20agendamento." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Conversar pelo WhatsApp</a>
+<a class="bt linha" href="https://wa.me/554187653887?text=Ol%C3%A1%21%20Quais%20servi%C3%A7os%20est%C3%A3o%20dispon%C3%ADveis%3F" target="_blank" rel="noopener">Consultar serviços</a>
+</div>
+<p class="micro">Tire suas dúvidas antes de agendar.</p>
+</div>
+<div class="palco" aria-hidden="true">
+<div class="f1">
+<svg class="art" viewBox="0 0 300 380" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M72 320c-3-51 12-69 47-83M185 241c33 11 50 39 48 79"/>
+<path d="M117 222v27c12 22 45 23 62 0v-32"/>
+<path d="M102 143c-5 32-2 67 20 84 17 13 41 12 58-2 23-20 28-56 21-90"/>
+<path d="M105 158c-5-42 12-78 54-79 38-1 61 34 52 76-5-24-19-47-37-54-7 26-33 43-69 57Z"/>
+<path d="M108 119c-25 9-40 46-35 82 4 26-1 52-14 69 27 5 42-6 47-23M194 111c27 16 38 45 31 80-6 29-2 55 14 75-24 11-46-1-50-25"/>
+<path d="M120 174c5 4 11 4 16 0m28 0c5 4 11 4 16 0m-29 7-4 19h9m-22 12c10 7 22 7 32-1"/>
+<path d="M116 262c12 32 44 53 61 58m7-58c-12 26-35 46-47 54"/>
+<path d="m53 98 4-12 4 12 12 4-12 4-4 12-4-12-12-4ZM237 189l3-9 3 9 9 3-9 3-3 9-3-9-9-3Z" stroke="#fff5e4"/>
+</svg>
+</div>
+<div class="f2"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6"><use href="#heart"/></svg></div>
+<span class="deco d1"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#spark"/></svg></span>
+<span class="deco d2"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#chat"/></svg></span>
+</div>
+</section>
+
+<div class="fatos">
+<div class="w">
+<div class="fato rv"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#pin"/></svg><div><b>Em Curitiba</b><span>Consulte a localização para sua visita</span></div></div>
+<div class="fato rv"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#chat"/></svg><div><b>Contato pelo WhatsApp</b><span>Informações em uma conversa</span></div></div>
+<div class="fato rv"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#calendar"/></svg><div><b>Planeje seu horário</b><span>Confirme a disponibilidade antes de ir</span></div></div>
+</div>
+</div>
+
+<section class="sec" id="servicos">
+<div class="w">
+<h2 class="rv">O que você gostaria de fazer?</h2>
+<p class="intro">Para saber quais serviços estão disponíveis e escolher seu próximo cuidado, comece contando o que tem em mente.</p>
+<div class="servicos">
+<article class="sv rv">
+<div class="visual"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><use href="#spark"/></svg></div>
+<div class="tx"><h3>Seu cuidado desejado</h3><p>Explique o que procura e pergunte sobre as opções de atendimento.</p><ul><li>Serviços disponíveis</li><li>Dúvidas sobre o procedimento</li><li>Informações para escolher</li></ul></div>
+</article>
+<article class="sv rv">
+<div class="visual"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><use href="#reference"/></svg></div>
+<div class="tx"><h3>Suas referências</h3><p>Se tiver uma ideia em mente, você pode compartilhá-la na conversa.</p><ul><li>Fotos de inspiração</li><li>Suas preferências</li><li>O resultado que você procura</li></ul></div>
+</article>
+<article class="sv rv">
+<div class="visual"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><use href="#chat"/></svg></div>
+<div class="tx"><h3>Valores e detalhes</h3><p>Consulte as informações do serviço antes de confirmar sua visita.</p><ul><li>Valor do atendimento</li><li>Tempo previsto</li><li>Formas de pagamento</li></ul></div>
+</article>
+<article class="sv rv">
+<div class="visual"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><use href="#calendar"/></svg></div>
+<div class="tx"><h3>Dia e horário</h3><p>Diga quando pretende ir e consulte as possibilidades de agenda.</p><ul><li>Datas disponíveis</li><li>Horário de atendimento</li><li>Confirmação do agendamento</li></ul></div>
+</article>
+</div>
+</div>
+</section>
+
+<section class="sec etapas" id="como">
+<div class="w">
+<h2 class="rv">Da primeira mensagem à sua visita</h2>
+<p class="intro">Combine os detalhes pelo WhatsApp e vá com as informações de que precisa.</p>
+<ol class="linha-t">
+<li class="rv"><b>Inicie a conversa</b><span>Conte qual cuidado você está buscando.</span></li>
+<li class="rv"><b>Tire suas dúvidas</b><span>Consulte serviços, valores e duração do atendimento.</span></li>
+<li class="rv"><b>Combine a data</b><span>Pergunte pelos horários e confirme a disponibilidade.</span></li>
+<li class="rv"><b>Prepare sua visita</b><span>Peça a localização e confira os detalhes antes de sair.</span></li>
+</ol>
+</div>
+</section>
+
+<section class="sec" id="sua-visita">
+<div class="w">
+<h2 class="rv">Uma visita do seu jeito</h2>
+<p class="intro">Uma mudança no visual ou a manutenção da rotina? Compartilhe suas preferências para consultar as opções.</p>
+<div class="galeria">
+<div class="inspira rv"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><use href="#spark"/></svg><span>Renovar<br>o visual</span></div>
+<div class="inspira rv"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><use href="#heart"/></svg><span>Cuidar<br>de você</span></div>
+<div class="inspira rv"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><use href="#reference"/></svg><span>Compartilhar<br>uma ideia</span></div>
+<div class="inspira rv"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><use href="#calendar"/></svg><span>Planejar<br>seu cuidado</span></div>
+</div>
+</div>
+</section>
+
+<section class="sec">
+<div class="w">
+<div class="nota rv">
+<div class="icone"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><use href="#chat"/></svg></div>
+<div><h2>Tem alguma dúvida antes de marcar?</h2><p>Pergunte pelo WhatsApp e consulte as informações para decidir seu próximo passo.</p></div>
+<a class="bt sol" href="https://wa.me/554187653887?text=Ol%C3%A1%21%20Gostaria%20de%20tirar%20uma%20d%C3%BAvida%20antes%20de%20agendar." target="_blank" rel="noopener">Tirar uma dúvida</a>
+</div>
+</div>
+</section>
+
+<section class="sec" id="contato" style="padding-top:0">
+<div class="w">
+<h2 class="rv">Planeje sua visita</h2>
+<p class="intro">Confira os detalhes de atendimento diretamente pelo contato abaixo.</p>
+<div class="visita">
+<div class="cx rv">
+<h3>Fale pelo WhatsApp</h3>
+<a class="contato" href="https://wa.me/554187653887" target="_blank" rel="noopener" aria-label="Abrir WhatsApp do número 41 8765-3887">(41) 8765-3887</a>
+<p>Envie sua mensagem com o serviço que procura e, se já souber, sua preferência de dia e horário.</p>
+<a class="bt" href="https://wa.me/554187653887?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20a%20disponibilidade%20para%20um%20atendimento." target="_blank" rel="noopener">Consultar disponibilidade</a>
+</div>
+<div class="cx rv">
+<h3>Antes de sair de casa</h3>
+<dl class="detalhes">
+<div><dt>Localização</dt><dd>Curitiba. Solicite o endereço completo pelo WhatsApp.</dd></div>
+<div><dt>Horários</dt><dd>Consulte os dias de atendimento e os horários disponíveis.</dd></div>
+<div><dt>Seu agendamento</dt><dd>Confirme o serviço, o valor e a data diretamente na conversa.</dd></div>
+</dl>
+</div>
+</div>
+</div>
+</section>
+
+<section class="fim">
+<span class="bolha" aria-hidden="true"></span><span class="bolha b2" aria-hidden="true"></span>
+<div class="w">
+<h2 class="rv">Vamos planejar seu próximo cuidado?</h2>
+<p>Conte o que você procura e consulte um horário que combine com a sua rotina.</p>
+<a class="bt sol" href="https://wa.me/554187653887?text=Ol%C3%A1%21%20Quero%20informa%C3%A7%C3%B5es%20para%20agendar%20um%20atendimento." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Conversar pelo WhatsApp</a>
+</div>
+</section>
+</main>
+
+<footer class="rp">
+<div class="w">
+<div class="rp-g">
+<div><h3>Beleza em Curitiba</h3><p>Informações sobre serviços e agendamento pelo WhatsApp.</p></div>
+<div><h4>Navegue</h4><nav aria-label="Navegação do rodapé"><a href="#servicos">Consulta de serviços</a><a href="#como">Como agendar</a><a href="#contato">Contato</a></nav></div>
+<div><h4>Entre em contato</h4><p>Curitiba</p><a href="https://wa.me/554187653887" target="_blank" rel="noopener">WhatsApp: (41) 8765-3887</a></div>
+</div>
+<div class="rp-f"><span>© 2026. Todos os direitos reservados.</span><span>Desenvolvido por <a href="https://readycode.com.br/" target="_blank" rel="noopener">ReadyCode</a></span></div>
+</div>
+</footer>
+
+<a class="zap" href="https://wa.me/554187653887?text=Ol%C3%A1%21%20Quero%20informa%C3%A7%C3%B5es%20sobre%20servi%C3%A7os%20e%20agendamento." target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp (abre em nova guia)"><svg aria-hidden="true"><use href="#wa"/></svg></a>
+<script>
+(function(){
+ if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ var observer=new IntersectionObserver(function(entries){
+  entries.forEach(function(entry){
+   if(entry.isIntersecting){entry.target.classList.remove('wait');observer.unobserve(entry.target);}
+  });
+ },{threshold:0.08});
+ document.querySelectorAll('.rv').forEach(function(el){
+  if(el.getBoundingClientRect().top>window.innerHeight){el.classList.add('wait');observer.observe(el);}
+ });
+})();
+</script>
+</body>
+</html>
